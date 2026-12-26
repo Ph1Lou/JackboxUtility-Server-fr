@@ -7,8 +7,8 @@
     "urls":[
         {
             "versions":["1.0.0"],
-            "api":"https://raw.githubusercontent.com/AlexisL61/JackboxUtility-Server-fr/main/api/v2",
-            "assets":"https://raw.githubusercontent.com/AlexisL61/JackboxUtility-Server-fr/main/assets"
+            "api":"https://raw.githubusercontent.com/Ph1Lou/JackboxUtility-Server-fr/serveur-local/api/v2",
+            "assets":"https://raw.githubusercontent.com/Ph1Lou/JackboxUtility-Server-fr/serveur-local/assets"
         }
     ],
     "controller":"laboxdejack.fr",
