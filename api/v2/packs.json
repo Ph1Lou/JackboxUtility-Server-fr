@@ -4527,6 +4527,95 @@
             "background":"backgrounds/jnp.jpg"
         },
         {
+            "id":"jss",
+            "name":"The Jackbox Survey Scramble",
+            "description":"Date de sortie : 2024",
+            "launchers_id":{
+                "steam":"2948640",
+                "epic":"6d2e6c642bf14068bad5388651538450"
+            },
+            "executables":{
+                "windows":"The Jackbox Survey Scramble.exe",
+                "mac":"The Jackbox Survey Scramble.app/Contents/MacOS/The Jackbox Survey Scramble",
+                "linux":"Launcher.sh"
+            },
+            "loader":{
+                "path":"loaders/standalones/default.zip",
+                "version":"1.0.0"
+            },
+            "configuration":{
+                "version_property":"buildVersion",
+                "version_origin":"game_file",
+                "version_file":"jbg.config.jet"
+            },
+            "resource_location":{
+                "mac":"The Jackbox Survey Scramble.app/Contents/Resources/macos"
+            },
+            "store_links":{
+                "steam":"https://store.steampowered.com/app/2948640/The_Jackbox_Survey_Scramble/",
+                "epic":"https://store.epicgames.com/p/the-jackbox-survey-scramble-8cfeb4"
+            },
+            "patchs":[],
+            "games":[
+                {
+                    "id":"surveyscramble",
+                    "name":"The Jackbox Survey Scramble",
+                    "background":"game_backgrounds/SurveyScramble.webp",
+                    "path":"",
+                    "game_info":{
+                        "players":{
+                            "min":2,
+                            "max":10
+                        },
+                        "playtime":{
+                            "min":5,
+                            "max":15
+                        },
+                        "family_friendly":"OPTIONAL",
+                        "audience":true,
+                        "audience_description":"Le public peut voter pour des réponses en même temps que les joueurs.",
+                        "stream_friendly":"PLAYABLE",
+                        "stream_friendly_description":"En mode rapide, la personne qui diffuse a un léger avantage dans « Bounce ». Les autres modes ne posent pas de problème.",
+                        "moderation":"FULL_MODERATION",
+                        "moderation_description":"Ce jeu n'a pas besoin de modération. Si l'option « Modération » est activée, les modérateurs qui accèdent à mod.jackbox.tv peuvent exclure des joueurs. Un filtre à grossièretés est aussi disponible.",
+                        "subtitles":true,
+                        "type":"VERSUS",
+                        "translation":"NATIVELY_TRANSLATED",
+                        "tagline":"Saurez-vous deviner ce que pensent les autres ?",
+                        "small_description":"Saurez-vous deviner ce que pensent les autres ?",
+                        "description":"Une collection de modes de jeu basés sur de vrais sondages : les réponses, en un seul mot, viennent de vraies personnes. À vous de deviner les plus populaires, ou les plus rares ! Le jeu est disponible en français.",
+                        "images":[
+                            "game_images/SurveyScramble/surveyscramble.mp4",
+                            "game_images/SurveyScramble/surveyscramble_1.webp",
+                            "game_images/SurveyScramble/surveyscramble_2.webp",
+                            "game_images/SurveyScramble/surveyscramble_3.webp",
+                            "game_images/SurveyScramble/surveyscramble_4.webp",
+                            "game_images/SurveyScramble/surveyscramble_5.webp"
+                        ],
+                        "tags":[
+                            "deduction",
+                            "knowledge",
+                            "writing",
+                            "talking"
+                        ],
+                        "length":"5 - 15 minutes"
+                    },
+                    "loader":{
+                        "path":"loaders/standalones/standalones.zip",
+                        "version":"1.0.0"
+                    },
+                    "launch_with_loaders":{
+                        "steam":true,
+                        "epic_games":true,
+                        "native":true
+                    },
+                    "patchs":[]
+                }
+            ],
+            "icon":"jss.ico",
+            "background":"backgrounds/jss.jpg"
+        },
+        {
             "id":"fbxl",
             "name":"Fibbage XL",
             "description":"Year of release: 2016",
@@ -5582,6 +5671,71 @@
             ],
             "icon":"uyw.ico",
             "background":"backgrounds/uyw.jpg"
+        },
+        {
+            "id":"uyw2",
+            "name":"Use Your Words 2",
+            "description":"Date de sortie : 2024",
+            "launchers_id":{
+                "steam":"3188960"
+            },
+            "executables":{
+                "windows":"UseYourWords2.exe",
+                "mac":"uyw2.app"
+            },
+            "configuration":{
+                "version_origin":"game_file",
+                "version_file":"config.dat",
+                "version_property":"buildVersion"
+            },
+            "store_links":{
+                "steam":"https://store.steampowered.com/app/3188960/Use_Your_Words_2/"
+            },
+            "patchs":[],
+            "games":[
+                {
+                    "id":"use_your_words_2",
+                    "name":"Use Your Words 2",
+                    "background":"game_backgrounds/UseYourWords2.webp",
+                    "path":"",
+                    "game_info":{
+                        "players":{
+                            "min":3,
+                            "max":6
+                        },
+                        "length":"30 minutes",
+                        "playtime":{
+                            "min":30,
+                            "max":30
+                        },
+                        "family_friendly":"OPTIONAL",
+                        "audience":true,
+                        "audience_description":"Jusqu'à 1 000 spectateurs peuvent participer : ils modifient les scores des joueurs, répondent à des questions et taquinent les joueurs pendant la partie.",
+                        "stream_friendly":"PLAYABLE",
+                        "moderation":"NO_MODERATION",
+                        "moderation_description":"Pas de modération manuelle, mais un mode famille permet de filtrer le contenu pour adultes.",
+                        "subtitles":false,
+                        "type":"VERSUS",
+                        "translation":"NATIVELY_TRANSLATED",
+                        "tagline":"Le jeu des gens drôles et de leurs amis qui ne le sont pas",
+                        "small_description":"Huit mini-jeux pour trouver la réplique la plus drôle",
+                        "description":"La suite de Use Your Words, avec de nouvelles questions et huit mini-jeux où il faut écrire la réplique la plus drôle : sous-titrer un extrait de film, compléter un titre de journal, inventer un sigle... Vous pouvez composer votre propre liste de mini-jeux et des spectateurs peuvent participer à la partie. Le jeu est disponible en français.",
+                        "images":[
+                            "game_images/UseYourWords2/useyourwords2.mp4",
+                            "game_images/UseYourWords2/useyourwords2_1.webp",
+                            "game_images/UseYourWords2/useyourwords2_2.webp",
+                            "game_images/UseYourWords2/useyourwords2_3.webp",
+                            "game_images/UseYourWords2/useyourwords2_4.webp"
+                        ],
+                        "tags":[
+                            "writing"
+                        ]
+                    },
+                    "patchs":[]
+                }
+            ],
+            "icon":"uyw2.ico",
+            "background":"backgrounds/uyw2.jpg"
         },
         {
             "id":"wtd",
